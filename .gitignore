@@ -1,0 +1,15 @@
+﻿venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.log
+.idea/
+.vscode/
+input/*
+output/*
+reports/*
+!input/.gitkeep
+!output/.gitkeep
+!reports/.gitkeep
